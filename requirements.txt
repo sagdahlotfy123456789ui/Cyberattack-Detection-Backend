@@ -1,0 +1,12 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic>=2.6
+numpy>=1.26
+pandas>=2.1
+# The model was pickled with scikit-learn 1.4.x -> keep the same minor version
+scikit-learn>=1.4,<1.5
+# Use the same xgboost version you trained with (check: pip show xgboost in Colab)
+xgboost>=2.0
+shap>=0.45
+joblib>=1.3
